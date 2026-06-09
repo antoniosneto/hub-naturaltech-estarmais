@@ -1,0 +1,7 @@
+*.jpeg
+*.jpg
+*.png
+!estarmais-assets/**/*.png
+!estarmais-assets/**/*.jpg
+index\ backup.html
+.playwright-mcp/

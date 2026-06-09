@@ -1,0 +1,91 @@
+/*
+ * ============================================================
+ * DESIGN TOKENS — Portal do Expositor (Francal / Media.on)
+ * Extraído das telas: Dashboard, Contrato, Marketplace,
+ *   Conteúdo & Onboarding, Usuários & Time Parceiro
+ * ============================================================
+ */
+
+:root {
+
+  /* ── Surface & Background ─────────────────────────── */
+  --background:           #f4f8fa;   /* app background */
+  --foreground:           #0f3d4a;   /* primary text */
+
+  --card:                 #ffffff;   /* card / panel surface */
+  --card-foreground:      #0f3d4a;
+
+  --border:               #d6e5ea;
+  --input:                #eef5f7;   /* input / search field bg */
+
+  /* ── Brand Primary ────────────────────────────────── */
+  --primary:              #0e667c;
+  --primary-foreground:   #ffffff;
+
+  /* ── Secondary / Tint ────────────────────────────── */
+  --secondary:            #ddf0f4;
+  --secondary-foreground: #0e667c;
+
+  /* ── Muted ────────────────────────────────────────── */
+  --muted:                #eaf2f5;
+  --muted-foreground:     #5e7f89;
+
+  /* ── Semantic: Success ────────────────────────────── */
+  --success:              #ddf4e8;
+  --success-foreground:   #186a49;
+
+  /* ── Semantic: Warning ────────────────────────────── */
+  --warning:              #fff1d6;
+  --warning-foreground:   #8a5a00;
+
+  /* ── Semantic: Destructive ────────────────────────── */
+  --destructive:          #f7e2e2;
+  --destructive-foreground: #9b2c2c;
+
+  /* ── Accent (bright teal / highlight) ────────────── */
+  --accent:               #28a7cc;
+  --accent-foreground:    #ffffff;
+
+  /* ── Sidebar ──────────────────────────────────────── */
+  --sidebar:              #0e667c;
+  --sidebar-foreground:   #eaf7fa;
+  --sidebar-primary:      #1b7e96;   /* active nav item bg */
+  --sidebar-primary-foreground: #ffffff;
+
+  /* ── Border Radius ────────────────────────────────── */
+  --radius-sm:  4px;
+  --radius-md:  6px;
+  --radius-lg:  8px;
+  --radius-xl:  12px;
+  --radius-full: 999px;
+
+  /* ── Typography ───────────────────────────────────── */
+  --font-family-body: 'Inter', system-ui, sans-serif;
+  /* Note: dashboard variant uses 'Geist' */
+
+  /* ── Spacing scale (reference) ────────────────────── */
+  /*  4px  = --space-1
+      8px  = --space-2
+     12px  = --space-3
+     16px  = --space-4
+     20px  = --space-5
+     24px  = --space-6
+     28px  = --space-7
+     36px  = --space-9     */
+
+  /* ── Sidebar utilities ────────────────────────────── */
+  --sidebar-nav-item-opacity: 0.82;     /* default nav label */
+  --sidebar-label-opacity:    0.72;     /* group label */
+  --sidebar-subtitle-opacity: 0.78;    /* brand subtitle */
+}
+
+/* ── Variant: alto contraste para contexto de alerta (contrato) ── */
+/* Aplique esta classe em <html> ou <body> quando precisar do tema de alerta */
+.theme-alert {
+  --accent:                #8c1d40;
+  --accent-foreground:     #ffffff;
+  --destructive:           #7b1e2b;
+  --destructive-foreground: #ffffff;
+  --warning:               #d6a33d;
+  --warning-foreground:    #3a2500;
+}
